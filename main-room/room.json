@@ -1,1 +1,2 @@
-{ "format": 1, "room": "HQ-13" }
+{ "format": 1, "room": "HQ-13",
+  "layouts": [{ "name": "Cabin", "interior": "room-data.json" }] }
